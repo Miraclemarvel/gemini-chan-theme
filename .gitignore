@@ -1,0 +1,20 @@
+# Runtime data, local secrets and build outputs
+.state/
+.env*
+*.log
+*.exe
+*.obj
+*.pdb
+*.zip
+*.user
+*.tmp
+*.lnk
+__pycache__/
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/releases/
+**/geminichan-reveal-*.svg
+**/quota-preview.png

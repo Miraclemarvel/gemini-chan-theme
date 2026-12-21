@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src 'self' file: data:;style-src 'unsafe-inline'">
+<title>Gemini 娘 · 星愿画册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif;background:#f5f2fa;color:#33284e}
+main{max-width:1060px;padding:30px;margin:auto}header,.brand,.modes,nav,.cap{display:flex;align-items:center;gap:12px}header,.cap{justify-content:space-between}
+.brand img{height:48px;width:48px}h1{font-size:23px;margin:0}small{font-size:12px;letter-spacing:1.5px;color:#71569d}
+input{position:absolute;width:1px;height:1px;opacity:0}label{display:block;cursor:pointer;padding:7px 15px;border-radius:20px;white-space:nowrap;font-weight:600}
+.modes{border:1px solid #ae9ccd66;background:#ffffffaf;border-radius:28px;padding:3px;gap:0}
+nav{flex-wrap:wrap;gap:4px;margin:25px 0 14px}
+label:hover{background:#a68cdc33}figure{position:relative;display:none;margin:0;border:1px solid #9b8cad55;overflow:hidden;border-radius:22px;background:white;box-shadow:0 12px 40px #3c217c12}
+.art{display:block;width:100%;max-height:68vh;object-fit:contain;background:#ece7f3}
+.cap{padding:15px 23px}.cap b{font-size:18px}.cap span,footer{color:#756c89;font-size:13px}
+footer{margin:18px 2px 0}.night{display:none}#night:checked~figure .day{display:none}#night:checked~figure .night{display:block}
+body:has(#night:checked){background:#16152a;color:#faf7ff}
+#night:checked~header .modes,#night:checked~figure{background:#28263d}
+#night:checked~figure .art{background:#1b192c}
+#night:checked~header small,#night:checked~figure span,#night:checked~footer{color:#bbb2d1}
+#day:checked~header label[for=day],
+#night:checked~header label[for=night],
+#art0:checked~nav label[for=art0],
+#art1:checked~nav label[for=art1],
+#art2:checked~nav label[for=art2],
+#art3:checked~nav label[for=art3],
+#art4:checked~nav label[for=art4],
+#art5:checked~nav label[for=art5]
+{background:#7050b2;color:white}
+#art0:checked~#frame0{display:block}
+#art1:checked~#frame1{display:block}
+#art2:checked~#frame2{display:block}
+#art3:checked~#frame3{display:block}
+#art4:checked~#frame4{display:block}
+#art5:checked~#frame5{display:block}
+#day:focus-visible~header label[for=day],#night:focus-visible~header label[for=night],input[name=art]:focus-visible~nav{outline:2px dashed #ad79ec;outline-offset:3px}
+@media(max-width:650px){main{padding:15px}h1{font-size:19px}.brand img{height:34px;width:34px}.brand{gap:7px}small{font-size:10px;letter-spacing:0}label{font-size:12px;padding:6px 10px}nav{margin:14px 0}.cap{padding:10px 16px}.cap b{font-size:15px}.cap span{font-size:11px}}
+</style>
+<main>
+<input type="radio" name="mode" id="day" checked><input type="radio" name="mode" id="night">
+<input type="radio" id="art0" name="art" checked>
+<input type="radio" id="art1" name="art">
+<input type="radio" id="art2" name="art">
+<input type="radio" id="art3" name="art">
+<input type="radio" id="art4" name="art">
+<input type="radio" id="art5" name="art">
+<header><div class="brand"><img src="gemini-chan-theme/assets/logo.svg" alt=""><div><h1>Gemini 娘 · 星愿画册</h1><small>ANTIGRAVITY　/　5.2.3</small></div></div>
+<div class="modes"><label for="day">白昼</label><label for="night">夜晚</label></div></header>
+<nav><label for="art0">原设</label><label for="art1">傲娇女仆</label><label for="art2">校园 JK</label><label for="art3">居家睡衣</label><label for="art4">夏夜烟花</label><label for="art5">主页</label></nav>
+<figure id="frame0"><div class="day"><img class="art" alt="星愿晨空" loading="lazy" src="gemini-chan-theme/assets/gallery/original-light.webp"><div class="cap"><b>星愿晨空</b><span>01　/　原设</span></div></div><div class="night"><img class="art" alt="星夜露台" loading="lazy" src="gemini-chan-theme/assets/gallery/original-dark.webp"><div class="cap"><b>星夜露台</b><span>01　/　原设</span></div></div></figure>
+<figure id="frame1"><div class="day"><img class="art" alt="晨光红茶" loading="lazy" src="gemini-chan-theme/assets/gallery/maid-light.webp"><div class="cap"><b>晨光红茶</b><span>02　/　傲娇女仆</span></div></div><div class="night"><img class="art" alt="月夜星茶" loading="lazy" src="gemini-chan-theme/assets/gallery/maid-dark.webp"><div class="cap"><b>月夜星茶</b><span>02　/　傲娇女仆</span></div></div></figure>
+<figure id="frame2"><div class="day"><img class="art" alt="晴空春樱" loading="lazy" src="gemini-chan-theme/assets/gallery/jk-light.webp"><div class="cap"><b>晴空春樱</b><span>03　/　校园 JK</span></div></div><div class="night"><img class="art" alt="暮色夜樱" loading="lazy" src="gemini-chan-theme/assets/gallery/jk-dark.webp"><div class="cap"><b>暮色夜樱</b><span>03　/　校园 JK</span></div></div></figure>
+<figure id="frame3"><div class="day"><img class="art" alt="慵懒晨光" loading="lazy" src="gemini-chan-theme/assets/gallery/pajamas-light.webp"><div class="cap"><b>慵懒晨光</b><span>04　/　居家睡衣</span></div></div><div class="night"><img class="art" alt="深夜软榻" loading="lazy" src="gemini-chan-theme/assets/gallery/pajamas-dark.webp"><div class="cap"><b>深夜软榻</b><span>04　/　居家睡衣</span></div></div></figure>
+<figure id="frame4"><div class="day"><img class="art" alt="夏日晴空" loading="lazy" src="gemini-chan-theme/assets/gallery/fireworks-light.webp"><div class="cap"><b>夏日晴空</b><span>05　/　夏夜烟花</span></div></div><div class="night"><img class="art" alt="祭典星夜" loading="lazy" src="gemini-chan-theme/assets/gallery/fireworks-dark.webp"><div class="cap"><b>祭典星夜</b><span>05　/　夏夜烟花</span></div></div></figure>
+<figure id="frame5"><div class="day"><img class="art" alt="日间主页" loading="lazy" src="gemini-chan-theme/assets/gemini-home-light-animated.webp"><div class="cap"><b>日间主页</b><span>06　/　主页</span></div></div><div class="night"><img class="art" alt="夜间主页" loading="lazy" src="gemini-chan-theme/assets/gemini-home-dark-animated.webp"><div class="cap"><b>夜间主页</b><span>06　/　主页</span></div></div></figure>
+<footer>动态壁纸原图预览，实际显示会叠加 AGY 的配色、透明度与阅读栏装饰。安装方法见同目录的「使用说明.txt」。</footer>
+</main></html>

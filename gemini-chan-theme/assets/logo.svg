@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191e3a"/>
+      <stop offset="100%" stop-color="#0d1022"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="ear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b8cf8"/>
+      <stop offset="100%" stop-color="#d896ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#bg)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="2.5"/>
+  <!-- Cute cat ear silhouettes -->
+  <path d="M31 46 L39 24 L56 38 Z" fill="url(#ear)"/>
+  <path d="M36 42 L41 30 L50 38 Z" fill="#fbcfe8" opacity="0.85"/>
+  <path d="M97 46 L89 24 L72 38 Z" fill="url(#ear)"/>
+  <path d="M92 42 L87 30 L78 38 Z" fill="#fbcfe8" opacity="0.85"/>
+  <!-- Gemini 4-pointed star emblem -->
+  <path d="M64 32 C66.5 52 76 61.5 96 64 C76 66.5 66.5 76 64 96 C61.5 76 52 66.5 32 64 C52 61.5 61.5 52 64 32 Z" fill="url(#star)" stroke="#fde68a" stroke-width="2"/>
+  <!-- Subtle heterochromia sparkles (magenta left, amber right) -->
+  <circle cx="38" cy="86" r="4.5" fill="#f472b6"/>
+  <circle cx="90" cy="86" r="4.5" fill="#fbbf24"/>
+</svg>

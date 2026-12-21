@@ -1,0 +1,62 @@
+{
+  "id": "01-gacha-light",
+  "label": "Gemini 娘 · 星愿原设",
+  "mode": "light",
+  "seeds": {
+    "link": "#2563eb",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "background": "#f5f4fc",
+    "foreground": "#1c1838",
+    "primary": "#6941ff",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#a21caf",
+    "sidebar": "#ece8faeb",
+    "card": "#ffffffbd",
+    "homeGlow": "#7c5cff22",
+    "border": "#7c3aed30",
+    "cardBorder": "#8b5cf648",
+    "sidebarStrong": "#e8e4fb",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#6941ff55",
+    "cardBorderStrong": "#6941ff70"
+  },
+  "syntax": {
+    "comment": "#686c91",
+    "punctuation": "#5b5f82",
+    "property": "#1d4ed8",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#db2777",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#0f766e",
+    "attrName": "#6d28d9",
+    "builtin": "#0369a1",
+    "operator": "#a21caf",
+    "variable": "#1c1838",
+    "attrValue": "#047857",
+    "keyword": "#7c3aed",
+    "function": "#2563eb",
+    "className": "#9a3412",
+    "regex": "#be185d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-home-light-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/gallery/original-light.webp",
+      "rendering": "auto",
+      "opacity": 0.76
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-original-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

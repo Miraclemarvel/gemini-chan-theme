@@ -1,0 +1,62 @@
+{
+  "id": "04-pajamas-light",
+  "label": "Gemini 娘 · 居家睡衣",
+  "mode": "light",
+  "seeds": {
+    "link": "#2563eb",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "background": "#fef8f2",
+    "foreground": "#2b1c18",
+    "primary": "#b45309",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#be123c",
+    "sidebar": "#f8ede3eb",
+    "card": "#fffcf7c2",
+    "homeGlow": "#f59e0b24",
+    "border": "#d9770630",
+    "cardBorder": "#f59e0b48",
+    "sidebarStrong": "#f5e6d8",
+    "cardStrong": "#fffdfa",
+    "borderStrong": "#b4530955",
+    "cardBorderStrong": "#d9770670"
+  },
+  "syntax": {
+    "comment": "#686c91",
+    "punctuation": "#5b5f82",
+    "property": "#1d4ed8",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#db2777",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#0f766e",
+    "attrName": "#6d28d9",
+    "builtin": "#0369a1",
+    "operator": "#a21caf",
+    "variable": "#1c1838",
+    "attrValue": "#047857",
+    "keyword": "#7c3aed",
+    "function": "#2563eb",
+    "className": "#9a3412",
+    "regex": "#be185d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-home-light-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/gallery/pajamas-light.webp",
+      "rendering": "auto",
+      "opacity": 0.76
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-pajamas-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

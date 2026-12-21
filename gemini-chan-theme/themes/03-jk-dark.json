@@ -1,0 +1,62 @@
+{
+  "id": "03-jk-dark",
+  "label": "Gemini 娘 · 校园 JK",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1120",
+    "foreground": "#eef0ff",
+    "link": "#93c5fd",
+    "success": "#6ee7b7",
+    "warning": "#fcd34d",
+    "error": "#fb7185",
+    "primary": "#e879f9",
+    "primaryForeground": "#120b1f",
+    "codeForeground": "#fda4af",
+    "sidebar": "#130f24eb",
+    "card": "#1f1733b5",
+    "homeGlow": "#e879f92b",
+    "border": "#e879f936",
+    "cardBorder": "#f5b8df5c",
+    "sidebarStrong": "#0e0a1c",
+    "cardStrong": "#1b142e",
+    "borderStrong": "#e879f964",
+    "cardBorderStrong": "#f5b8df85"
+  },
+  "syntax": {
+    "comment": "#7d86b0",
+    "punctuation": "#9ca5cf",
+    "property": "#93c5fd",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#f472b6",
+    "constant": "#fcd34d",
+    "number": "#fbbf24",
+    "string": "#86efac",
+    "attrName": "#c4b5fd",
+    "builtin": "#7dd3fc",
+    "operator": "#f0abfc",
+    "variable": "#e2e8ff",
+    "attrValue": "#a7f3d0",
+    "keyword": "#c084fc",
+    "function": "#60a5fa",
+    "className": "#fde047",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-home-dark-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/gallery/jk-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.76
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-jk-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

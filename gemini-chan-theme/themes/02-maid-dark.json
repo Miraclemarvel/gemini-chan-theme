@@ -1,0 +1,62 @@
+{
+  "id": "02-maid-dark",
+  "label": "Gemini 娘 · 傲娇女仆",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1120",
+    "foreground": "#eef0ff",
+    "link": "#93c5fd",
+    "success": "#6ee7b7",
+    "warning": "#fcd34d",
+    "error": "#fb7185",
+    "primary": "#f472b6",
+    "primaryForeground": "#120b1a",
+    "codeForeground": "#fbcfe8",
+    "sidebar": "#120e1feb",
+    "card": "#1d162cb8",
+    "homeGlow": "#f472b62b",
+    "border": "#f472b638",
+    "cardBorder": "#f9a8d458",
+    "sidebarStrong": "#0d0917",
+    "cardStrong": "#1a1328",
+    "borderStrong": "#f472b666",
+    "cardBorderStrong": "#f9a8d482"
+  },
+  "syntax": {
+    "comment": "#7d86b0",
+    "punctuation": "#9ca5cf",
+    "property": "#93c5fd",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#f472b6",
+    "constant": "#fcd34d",
+    "number": "#fbbf24",
+    "string": "#86efac",
+    "attrName": "#c4b5fd",
+    "builtin": "#7dd3fc",
+    "operator": "#f0abfc",
+    "variable": "#e2e8ff",
+    "attrValue": "#a7f3d0",
+    "keyword": "#c084fc",
+    "function": "#60a5fa",
+    "className": "#fde047",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-home-dark-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/gallery/maid-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.76
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-maid-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

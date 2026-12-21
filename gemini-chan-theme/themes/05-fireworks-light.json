@@ -1,0 +1,62 @@
+{
+  "id": "05-fireworks-light",
+  "label": "Gemini 娘 · 夏夜烟花",
+  "mode": "light",
+  "seeds": {
+    "link": "#2563eb",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "background": "#f0f7ff",
+    "foreground": "#111c36",
+    "primary": "#1d4ed8",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#b45309",
+    "sidebar": "#e5effceb",
+    "card": "#fafdffbe",
+    "homeGlow": "#3b82f624",
+    "border": "#2563eb30",
+    "cardBorder": "#60a5fa50",
+    "sidebarStrong": "#dce9fb",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#1d4ed855",
+    "cardBorderStrong": "#2563eb70"
+  },
+  "syntax": {
+    "comment": "#686c91",
+    "punctuation": "#5b5f82",
+    "property": "#1d4ed8",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#db2777",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#0f766e",
+    "attrName": "#6d28d9",
+    "builtin": "#0369a1",
+    "operator": "#a21caf",
+    "variable": "#1c1838",
+    "attrValue": "#047857",
+    "keyword": "#7c3aed",
+    "function": "#2563eb",
+    "className": "#9a3412",
+    "regex": "#be185d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-home-light-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/gallery/fireworks-light.webp",
+      "rendering": "auto",
+      "opacity": 0.76
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-fireworks-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

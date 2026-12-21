@@ -1,0 +1,224 @@
+{
+  "outfits": [
+    {
+      "id": "original",
+      "name": "原设 · 星愿晨空 / 星夜露台",
+      "dark": {
+        "animated": "assets/gallery/original-dark.webp",
+        "seeds": {
+          "background": "#0e1120",
+          "foreground": "#eef0ff",
+          "primary": "#a78bfa",
+          "primaryForeground": "#0e1120",
+          "codeForeground": "#f0abfc",
+          "sidebar": "#0c0f22eb",
+          "card": "#161b36b8",
+          "homeGlow": "#a78bfa2e",
+          "border": "#a78bfa33",
+          "cardBorder": "#a78bfa52",
+          "sidebarStrong": "#090b16",
+          "cardStrong": "#141932",
+          "borderStrong": "#a78bfa5c",
+          "cardBorderStrong": "#c4b5fd78"
+        },
+        "chatColumn": "assets/chat-column-original-dark.svg"
+      },
+      "light": {
+        "animated": "assets/gallery/original-light.webp",
+        "seeds": {
+          "background": "#f5f4fc",
+          "foreground": "#1c1838",
+          "primary": "#6941ff",
+          "primaryForeground": "#ffffff",
+          "codeForeground": "#a21caf",
+          "sidebar": "#ece8faeb",
+          "card": "#ffffffbd",
+          "homeGlow": "#7c5cff22",
+          "border": "#7c3aed30",
+          "cardBorder": "#8b5cf648",
+          "sidebarStrong": "#e8e4fb",
+          "cardStrong": "#ffffff",
+          "borderStrong": "#6941ff55",
+          "cardBorderStrong": "#6941ff70"
+        },
+        "chatColumn": "assets/chat-column-original-light.svg"
+      }
+    },
+    {
+      "id": "maid",
+      "name": "傲娇女仆 · 晨光红茶 / 月夜星茶",
+      "dark": {
+        "animated": "assets/gallery/maid-dark.webp",
+        "seeds": {
+          "background": "#0e1120",
+          "foreground": "#eef0ff",
+          "primary": "#f472b6",
+          "primaryForeground": "#120b1a",
+          "codeForeground": "#fbcfe8",
+          "sidebar": "#120e1feb",
+          "card": "#1d162cb8",
+          "homeGlow": "#f472b62b",
+          "border": "#f472b638",
+          "cardBorder": "#f9a8d458",
+          "sidebarStrong": "#0d0917",
+          "cardStrong": "#1a1328",
+          "borderStrong": "#f472b666",
+          "cardBorderStrong": "#f9a8d482"
+        },
+        "chatColumn": "assets/chat-column-maid-dark.svg"
+      },
+      "light": {
+        "animated": "assets/gallery/maid-light.webp",
+        "seeds": {
+          "background": "#fdf4f9",
+          "foreground": "#2a1428",
+          "primary": "#be185d",
+          "primaryForeground": "#ffffff",
+          "codeForeground": "#9d174d",
+          "sidebar": "#f7e8f1eb",
+          "card": "#fff9fcbe",
+          "homeGlow": "#ec489924",
+          "border": "#db277730",
+          "cardBorder": "#ec489948",
+          "sidebarStrong": "#f4e1ed",
+          "cardStrong": "#fffbfd",
+          "borderStrong": "#be185d55",
+          "cardBorderStrong": "#db277770"
+        },
+        "chatColumn": "assets/chat-column-maid-light.svg"
+      }
+    },
+    {
+      "id": "jk",
+      "name": "校园 JK · 晴空春樱 / 暮色夜樱",
+      "dark": {
+        "animated": "assets/gallery/jk-dark.webp",
+        "seeds": {
+          "background": "#0e1120",
+          "foreground": "#eef0ff",
+          "primary": "#e879f9",
+          "primaryForeground": "#120b1f",
+          "codeForeground": "#fda4af",
+          "sidebar": "#130f24eb",
+          "card": "#1f1733b5",
+          "homeGlow": "#e879f92b",
+          "border": "#e879f936",
+          "cardBorder": "#f5b8df5c",
+          "sidebarStrong": "#0e0a1c",
+          "cardStrong": "#1b142e",
+          "borderStrong": "#e879f964",
+          "cardBorderStrong": "#f5b8df85"
+        },
+        "chatColumn": "assets/chat-column-jk-dark.svg"
+      },
+      "light": {
+        "animated": "assets/gallery/jk-light.webp",
+        "seeds": {
+          "background": "#f2f6fe",
+          "foreground": "#171b38",
+          "primary": "#7c3aed",
+          "primaryForeground": "#ffffff",
+          "codeForeground": "#be185d",
+          "sidebar": "#e8eefceb",
+          "card": "#fbfdffbe",
+          "homeGlow": "#c084fc24",
+          "border": "#a855f730",
+          "cardBorder": "#e879f948",
+          "sidebarStrong": "#e2eafb",
+          "cardStrong": "#ffffff",
+          "borderStrong": "#7c3aed55",
+          "cardBorderStrong": "#c026d368"
+        },
+        "chatColumn": "assets/chat-column-jk-light.svg"
+      }
+    },
+    {
+      "id": "pajamas",
+      "name": "居家睡衣 · 慵懒晨光 / 深夜软榻",
+      "dark": {
+        "animated": "assets/gallery/pajamas-dark.webp",
+        "seeds": {
+          "background": "#0e1120",
+          "foreground": "#eef0ff",
+          "primary": "#fbbf24",
+          "primaryForeground": "#16101c",
+          "codeForeground": "#fda4af",
+          "sidebar": "#14101eeb",
+          "card": "#21192bb8",
+          "homeGlow": "#fbbf2426",
+          "border": "#fbbf2434",
+          "cardBorder": "#fcd34d50",
+          "sidebarStrong": "#0f0c18",
+          "cardStrong": "#1e1628",
+          "borderStrong": "#fbbf2460",
+          "cardBorderStrong": "#fde68a78"
+        },
+        "chatColumn": "assets/chat-column-pajamas-dark.svg"
+      },
+      "light": {
+        "animated": "assets/gallery/pajamas-light.webp",
+        "seeds": {
+          "background": "#fef8f2",
+          "foreground": "#2b1c18",
+          "primary": "#b45309",
+          "primaryForeground": "#ffffff",
+          "codeForeground": "#be123c",
+          "sidebar": "#f8ede3eb",
+          "card": "#fffcf7c2",
+          "homeGlow": "#f59e0b24",
+          "border": "#d9770630",
+          "cardBorder": "#f59e0b48",
+          "sidebarStrong": "#f5e6d8",
+          "cardStrong": "#fffdfa",
+          "borderStrong": "#b4530955",
+          "cardBorderStrong": "#d9770670"
+        },
+        "chatColumn": "assets/chat-column-pajamas-light.svg"
+      }
+    },
+    {
+      "id": "fireworks",
+      "name": "夏夜烟花 · 夏日晴空 / 祭典星夜",
+      "dark": {
+        "animated": "assets/gallery/fireworks-dark.webp",
+        "seeds": {
+          "background": "#0e1120",
+          "foreground": "#eef0ff",
+          "primary": "#fbbf24",
+          "primaryForeground": "#0c0f1d",
+          "codeForeground": "#f9a8d4",
+          "sidebar": "#0b0f21eb",
+          "card": "#12172eb5",
+          "homeGlow": "#f59e0b2a",
+          "border": "#f59e0b38",
+          "cardBorder": "#fbbf2456",
+          "sidebarStrong": "#080b18",
+          "cardStrong": "#10152b",
+          "borderStrong": "#fbbf2466",
+          "cardBorderStrong": "#fcd34d80"
+        },
+        "chatColumn": "assets/chat-column-fireworks-dark.svg"
+      },
+      "light": {
+        "animated": "assets/gallery/fireworks-light.webp",
+        "seeds": {
+          "background": "#f0f7ff",
+          "foreground": "#111c36",
+          "primary": "#1d4ed8",
+          "primaryForeground": "#ffffff",
+          "codeForeground": "#b45309",
+          "sidebar": "#e5effceb",
+          "card": "#fafdffbe",
+          "homeGlow": "#3b82f624",
+          "border": "#2563eb30",
+          "cardBorder": "#60a5fa50",
+          "sidebarStrong": "#dce9fb",
+          "cardStrong": "#ffffff",
+          "borderStrong": "#1d4ed855",
+          "cardBorderStrong": "#2563eb70"
+        },
+        "chatColumn": "assets/chat-column-fireworks-light.svg"
+      }
+    }
+  ]
+}

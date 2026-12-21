@@ -1,0 +1,62 @@
+{
+  "id": "03-jk-light",
+  "label": "Gemini 娘 · 校园 JK",
+  "mode": "light",
+  "seeds": {
+    "link": "#2563eb",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "background": "#f2f6fe",
+    "foreground": "#171b38",
+    "primary": "#7c3aed",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#be185d",
+    "sidebar": "#e8eefceb",
+    "card": "#fbfdffbe",
+    "homeGlow": "#c084fc24",
+    "border": "#a855f730",
+    "cardBorder": "#e879f948",
+    "sidebarStrong": "#e2eafb",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#7c3aed55",
+    "cardBorderStrong": "#c026d368"
+  },
+  "syntax": {
+    "comment": "#686c91",
+    "punctuation": "#5b5f82",
+    "property": "#1d4ed8",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#db2777",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#0f766e",
+    "attrName": "#6d28d9",
+    "builtin": "#0369a1",
+    "operator": "#a21caf",
+    "variable": "#1c1838",
+    "attrValue": "#047857",
+    "keyword": "#7c3aed",
+    "function": "#2563eb",
+    "className": "#9a3412",
+    "regex": "#be185d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-home-light-animated.webp",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/gallery/jk-light.webp",
+      "rendering": "auto",
+      "opacity": 0.76
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-jk-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

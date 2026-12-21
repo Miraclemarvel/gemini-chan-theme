@@ -1,0 +1,4 @@
+# Preserve the bytes checked by the release manifests on every platform.
+* -text
+*.webp binary
+*.svg -diff
