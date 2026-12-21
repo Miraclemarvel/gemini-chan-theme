@@ -2,6 +2,8 @@
 
 Google Antigravity 桌面端的非官方动态主题。五套造型各有白昼和夜晚两种配色，主页也有一对独立的动态壁纸。
 
+本主题中的 Gemini 娘形象参考了 B 站 UP 主 [ZipZipPipe](https://space.bilibili.com/4168597) 的角色设计。
+
 | 星愿原设 · 白昼 | 星愿原设 · 夜晚 |
 | :---: | :---: |
 | ![星愿原设浅色动态壁纸](gemini-chan-theme/assets/gallery/original-light.webp) | ![星愿原设深色动态壁纸](gemini-chan-theme/assets/gallery/original-dark.webp) |
